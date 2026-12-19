@@ -1,0 +1,13 @@
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: Item is already borrowed.
+Alice returned: Book: Python 101 by A. Rao (ID 1)
+Late fee: Rs 6
+Could not return: This item was not borrowed by this member.
+Bob borrowed: Magazine: Python Monthly (ID 2), Issue 1
+Could not borrow: Borrowing limit reached.
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magazine: Python Monthly (ID 2), Issue 1 -> late fee for 3 days: Rs 3
+DVD: Python 101 (ID 3), 120 minutes -> late fee for 3 days: Rs 15
+Total items created: 3
+Cannot access private attribute: 'Book' object has no attribute '__available'
+Book availability: True
