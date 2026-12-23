@@ -92,3 +92,13 @@ Postman success and failure screenshots are included in the `screenshots/` direc
 
 - `reporters.json` stores reporter records.
 - `issues.json` stores issue records.
+
+
+
+## API Testing
+
+### Successful Issue Creation
+![Issue Success](screenshots/issue-success.png)
+
+### Issue Validation Error
+![Issue Validation Error](screenshots/issue-validation-error.png)
